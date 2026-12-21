@@ -155,3 +155,12 @@ vite.config.ts.timestamp-*
 .nx/cache
 .nx/workspace-data
 .nx/migrate-runs
+
+# Miso local builds
+/source/atlas.png
+/source/anim.json
+/source/check.png
+/source/*.gif
+/source/miso-siamese-v32/
+.DS_Store
+Thumbs.db
