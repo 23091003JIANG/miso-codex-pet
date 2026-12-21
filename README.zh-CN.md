@@ -8,9 +8,11 @@
 | :---: | :---: | :---: |
 | ![米酥敲键盘](assets/working.gif) | ![米酥歪头等你](assets/waiting.gif) | ![米酥举起对勾牌](assets/ready.gif) |
 
-## [点这里下载米酥，Windows 和 Mac 通用 ↓](https://raw.githubusercontent.com/23091003JIANG/miso-codex-pet/main/download/Miso-Codex.zip)
+## [点这里下载米酥，Windows 和 Mac 通用 ↓](https://github.com/23091003JIANG/miso-codex-pet/releases/latest/download/Miso-Codex.zip)
 
 **Miso-Codex.zip** 约 323 KB。请先确认桌面客户端的设置里有「智能伙伴」或「Pets」，并支持自定义伙伴。安装只需解压和复制文件夹，无需运行脚本。
+
+[版本说明](https://github.com/23091003JIANG/miso-codex-pet/releases/tag/v3.2) · [查看九组动作图集](miso-siamese-v32/spritesheet.webp)
 
 ## 三步安装
 

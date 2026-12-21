@@ -8,9 +8,11 @@ Miso types along on a mint keyboard, tilts her head when she needs you, and hold
 | :---: | :---: | :---: |
 | ![Miso typing on a mint keyboard](assets/working.gif) | ![Miso tilting her head](assets/waiting.gif) | ![Miso raising a check mark](assets/ready.gif) |
 
-## [Download Miso for Windows & macOS ↓](https://raw.githubusercontent.com/23091003JIANG/miso-codex-pet/main/download/Miso-Codex.zip)
+## [Download Miso for Windows & macOS ↓](https://github.com/23091003JIANG/miso-codex-pet/releases/latest/download/Miso-Codex.zip)
 
 **Miso-Codex.zip** · 323 KB · Requires a desktop app with **Settings → Pets** and custom pets enabled. You only need the ZIP and your file manager. No terminal or extra apps required.
+
+[Release notes](https://github.com/23091003JIANG/miso-codex-pet/releases/tag/v3.2) · [All nine animations](miso-siamese-v32/spritesheet.webp)
 
 ## Install in three steps
 
