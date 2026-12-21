@@ -20,7 +20,7 @@ jobs:
           set -euo pipefail
           target=0118a90d780d9df9e0ad6a4877511c03794f6ae0
           if gh release view v3.2 >/dev/null 2>&1; then exit 0; fi
-          gh api "repos/$GH_REPO/contents/download/Miso-Codex.zip?ref=$target" -H 'Accept: application/vnd.github.raw+json' > Miso-Codex.zip
+          curl --fail --silent --show-error --location --retry 3 "https://raw.githubusercontent.com/$GH_REPO/$target/download/Miso-Codex.zip" --output Miso-Codex.zip
           echo '57c4c6b929fb4642beff4082a1cdce68623a8bbb7f0f31f358b6058ca5660648  Miso-Codex.zip' | sha256sum -c -
           cat > notes.md <<'NOTES'
           ![Miso](https://raw.githubusercontent.com/23091003JIANG/miso-codex-pet/v3.2/assets/ready.gif)
